@@ -156,13 +156,6 @@ The notebook contains the data preparation, feature extraction, model training, 
 - The Bonn dataset is relatively small and does not represent every clinical recording condition.
 - High scores on this dataset do not establish clinical usefulness or diagnostic reliability.
 
-## Project information
-
-- **Course:** CEAI 321 — Introduction to Machine Learning
-- **Project title:** Early Detection of Epileptic Seizures from EEG Signals using XGBoost: A Comparative Study with Classical Machine Learning Baselines
-- **Term:** Spring 2026
-- **Type:** University Team Project
-
 ### Team
 
 - Abdulwadod Badogiash
